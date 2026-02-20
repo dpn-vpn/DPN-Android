@@ -7,7 +7,8 @@ Language docs:
 - فارسی: `docs/README.fa.md`
 - 中文: `docs/README.zh.md`
 
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/73b30aa5-eac5-4623-9cc1-f1cf5555d90b" />
+<img width="576" height="1223" alt="image" src="https://github.com/user-attachments/assets/bc1b8f68-a096-4d94-863f-e63a79d7fe0d" />
+
 
 
 ## Features ✨
