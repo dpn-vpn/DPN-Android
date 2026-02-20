@@ -1,0 +1,75 @@
+package com.oklookat.spectra.ui.viewmodel
+
+import androidx.annotation.StringRes
+import com.oklookat.spectra.model.AppUpdate
+import com.oklookat.spectra.model.Group
+import com.oklookat.spectra.model.P2PPayload
+import com.oklookat.spectra.model.PendingGroup
+import com.oklookat.spectra.model.PendingProfile
+import com.oklookat.spectra.model.Profile
+import com.oklookat.spectra.model.Resource
+import com.oklookat.spectra.model.Screen
+import com.oklookat.spectra.service.DPNrayVpnService
+
+data class SettingsState(
+    val isIpv6Enabled: Boolean = false,
+    val vpnAddress: String = "",
+    val vpnDns: String = "",
+    val vpnAddressIpv6: String = "",
+    val vpnDnsIpv6: String = "",
+    val vpnMtu: Int = 9000,
+    val appLanguage: String = "en",
+    val appTheme: String = "system",
+    val connectionNetwork: String = "xray",
+    val autoConnectBest: Boolean = false,
+    val onboardingDone: Boolean = false,
+    val hotspotShareEnabled: Boolean = false,
+    val usbProxyShareEnabled: Boolean = false,
+    val appRoutingEnabled: Boolean = false,
+    val appRoutingPackages: Set<String> = emptySet()
+)
+
+data class MainUiState(
+    val isVpnEnabled: Boolean = DPNrayVpnService.isServiceRunning,
+    val currentScreen: Screen = Screen.Main,
+    val groups: List<Group> = emptyList(),
+    val profiles: List<Profile> = emptyList(),
+    val resources: List<Resource> = emptyList(),
+    
+    // Resource Download State
+    val downloadingResources: Map<String, Float> = emptyMap(), // name -> progress (0f..1f)
+    
+    val selectedProfileId: String? = null,
+    val deepLinkProfile: PendingProfile? = null,
+    val pendingProfileToReplace: PendingProfile? = null,
+    val deepLinkGroup: PendingGroup? = null,
+    val pendingGroupToReplace: PendingGroup? = null,
+    val showDeepLinkVerifyDialog: Boolean = false,
+    val isDeepLinkVerified: Boolean = true,
+    val settings: SettingsState = SettingsState(),
+    
+    // P2P State
+    val isP2PServerRunning: Boolean = false,
+    val p2pServerUrl: String? = null,
+    val p2pServerToken: String? = null,
+    val p2pPayloadToAccept: P2PPayload? = null,
+    val showP2PReplaceDialog: Boolean = false,
+
+    // App Update
+    val availableUpdate: AppUpdate? = null,
+    val isDownloadingUpdate: Boolean = false,
+    val updateDownloadProgress: Float = 0f
+) {
+    val isDownloadingResource: Boolean get() = downloadingResources.isNotEmpty()
+}
+
+sealed class MainUiEvent {
+    data class ShowToast(
+        val message: String? = null,
+        @get:StringRes val messageResId: Int? = null,
+        val formatArgs: List<Any> = emptyList(),
+        val isLong: Boolean = false
+    ) : MainUiEvent()
+    data object RestartVpn : MainUiEvent()
+    data object OpenDeepLinkSettings : MainUiEvent()
+}

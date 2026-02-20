@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">DPN</string>
+
+    <!-- Navigation & Titles -->
+    <string name="home">خانه</string>
+    <string name="profiles">پروفایل‌ها</string>
+    <string name="logs">لاگ‌ها</string>
+    <string name="settings">تنظیمات</string>
+    <string name="resources">منابع</string>
+
+    <!-- Common Actions -->
+    <string name="add">افزودن</string>
+    <string name="save">ذخیره</string>
+    <string name="edit">ویرایش</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">انصراف</string>
+    <string name="refresh">به‌روزرسانی</string>
+    <string name="replace">جایگزینی</string>
+    <string name="accept">پذیرفتن</string>
+    <string name="configure">پیکربندی</string>
+    <string name="later">بعداً</string>
+    <string name="ping">پینگ</string>
+    <string name="all">همه</string>
+    <string name="change">تغییر</string>
+
+    <!-- Main Screen -->
+    <string name="disable_vpn">قطع اتصال</string>
+    <string name="enable_vpn">اتصال</string>
+
+    <!-- Profiles Screen -->
+    <string name="selected_count">%1$d انتخاب شد</string>
+    <string name="add_profile">افزودن پروفایل</string>
+    <string name="no_profiles_yet">هنوز پروفایلی وجود ندارد</string>
+    <string name="no_profiles_hint">برای شروع یک پروفایل جدید یا گروه اضافه کنید.</string>
+    <string name="refresh_all_remote">به‌روزرسانی همه</string>
+    <string name="import_from_file">از فایل</string>
+    <string name="import_from_clipboard">از کلیپ‌بورد</string>
+    <string name="manual_local">دستی</string>
+    <string name="remote">از لینک</string>
+    <string name="from_subscription">از اشتراک</string>
+    <string name="subscription_desc">وارد کردن لینک اشتراک V2Ray</string>
+    <string name="subscription_name">نام اشتراک</string>
+    <string name="remote_desc">وارد کردن از طریق URL</string>
+    <string name="import_file_desc">وارد کردن از فایل</string>
+    <string name="import_clipboard_desc">وارد کردن متن کانفیگ کپی شده</string>
+    <string name="manual_local_desc">ایجاد دستی</string>
+    <string name="profile_updated">پروفایل به‌روز شد</string>
+    <string name="update_failed">به‌روزرسانی ناموفق بود</string>
+    <string name="profiles_update_result">به‌روز شده: %1$d، ناموفق: %2$d</string>
+    <string name="name">نام</string>
+    <string name="url">آدرس URL</string>
+    <string name="file_name">نام فایل</string>
+    <string name="description_optional">توضیحات (اختیاری)</string>
+    <string name="auto_update">بروزرسانی خودکار</string>
+    <string name="auto_update_desc">بررسی بروزرسانی‌ها از لینک</string>
+    <string name="interval_minutes">بازه زمانی (دقیقه)</string>
+    <string name="interval_minutes_hourly">بازه زمانی (ساعت)</string>
+    <string name="configuration_json">پیکربندی (JSON)</string>
+    <string name="active">فعال</string>
+    <string name="failed_to_read_file">خواندن فایل ناموفق بود</string>
+    <string name="clipboard_empty">کلیپ‌بورد حاوی متن کانفیگ معتبر نیست</string>
+    <string name="add_group">افزودن گروه</string>
+    <string name="delete_group">حذف گروه</string>
+    <string name="share_group">اشتراک‌گذاری گروه (P2P)</string>
+    <string name="share_source_url">اشتراک‌گذاری لینک منبع</string>
+    <string name="export_secure_dpnv">خروجی امن .dpnv</string>
+    <string name="export_dpnv_action">رمزگذاری و خروجی</string>
+    <string name="export_success">فایل امن با موفقیت ایجاد شد</string>
+    <string name="export_failed">ایجاد فایل امن ناموفق بود</string>
+    <string name="import_dpnv_title">وارد کردن فایل امن .dpnv</string>
+    <string name="import_dpnv_action">رمزگشایی و وارد کردن</string>
+    <string name="password">رمز عبور</string>
+    <string name="password_optional">رمز عبور اختیاری</string>
+    <string name="password_protection">محافظت با رمز عبور</string>
+    <string name="security_pattern">الگوی امنیتی</string>
+    <string name="dpnv_security_hint">رمز عبور اختیاری است. در صورت فعال‌سازی، حداقل طول ۴ کاراکتر است. فایل‌ها همیشه با کلید داخلی DPN رمزگذاری می‌شوند.</string>
+    <string name="invalid_or_wrong_password">فایل .dpnv نامعتبر یا رمز عبور اشتباه است</string>
+    <string name="url_optional_remote">آدرس URL (اختیاری)</string>
+    <string name="sort">مرتب‌سازی</string>
+    <string name="sort_as_is">پیش‌فرض</string>
+    <string name="sort_by_name_asc">نام (الف-ی)</string>
+    <string name="sort_by_name_desc">نام (ی-الف)</string>
+    <string name="sort_by_ping_asc">پینگ (کم-زیاد)</string>
+    <string name="sort_by_ping_desc">پینگ (زیاد-کم)</string>
+    <string name="name_already_exists">نام تکراری است</string>
+    <string name="invalid_url">آدرس URL نامعتبر است</string>
+    <string name="min_15_min">حداقل ۱۵ دقیقه</string>
+    <string name="local_profile">محلی</string>
+    <string name="remote_profile">از راه دور</string>
+    <string name="subscription_imported">اشتراک وارد شد</string>
+    <string name="subscription_import_failed">وارد کردن اشتراک ناموفق بود</string>
+    <string name="subscription_importing">در حال وارد کردن اشتراک...</string>
+
+    <!-- Settings Screen -->
+    <string name="connection">اتصال</string>
+    <string name="ipv6_support">پشتیبانی IPv6</string>
+    <string name="enable_ipv6_tunneling">فعال‌سازی تونل IPv6</string>
+    <string name="tunnel_ipv4">تونل (IPv4)</string>
+    <string name="tunnel_ipv6">تونل (IPv6)</string>
+    <string name="advanced">پیشرفته</string>
+    <string name="language">زبان</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fa">فارسی</string>
+    <string name="lang_zh">Chinese</string>
+    <string name="address">آدرس</string>
+    <string name="dns_server">سرور DNS</string>
+    <string name="mtu">MTU</string>
+    <string name="easy_import_title">وارد کردن آسان</string>
+    <string name="supported_links">لینک‌های پشتیبانی شده</string>
+    <string name="supported_links_enabled">فعال</string>
+    <string name="supported_links_disabled">غیرفعال در سیستم</string>
+    <string name="app_updates">به‌روزرسانی‌های برنامه</string>
+    <string name="check_for_updates">بررسی به‌روزرسانی</string>
+    <string name="up_to_date">برنامه به‌روز است</string>
+    <string name="manage_geo_files">مدیریت فایل‌های مکانی DPNray</string>
+    <string name="appearance">ظاهر</string>
+    <string name="theme">تم</string>
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+
+    <!-- Resources Screen -->
+    <string name="add_resource">افزودن منبع</string>
+    <string name="reload_all">بارگذاری مجدد همه</string>
+    <string name="file_from_url">از آدرس URL</string>
+    <string name="file_from_storage">از حافظه</string>
+    <string name="unique_name_required">نام یکتا الزامی است</string>
+    <string name="name_reserved">این نام رزرو شده است</string>
+    <string name="resource_added">منبع اضافه شد</string>
+    <string name="failed_to_add_resource">افزودن منبع ناموفق بود</string>
+    <string name="all_resources_reloaded">تمام منابع مجدداً بارگذاری شدند</string>
+    <string name="failed_to_reload_resources">بارگذاری مجدد برخی منابع ناموفق بود</string>
+    <string name="size_kb">%1$.2f کیلوبایت</string>
+    <string name="size_mb">%1$.2f مگابایت</string>
+    <string name="resource_updated">منبع به‌روز شد</string>
+    <string name="failed_to_update_resource">به‌روزرسانی منبع ناموفق بود</string>
+    <string name="system_resource">سیستمی</string>
+    <string name="presets">پیش‌فرص‌ها</string>
+    <string name="preset_system">پیش‌فرض سیستم</string>
+    <string name="preset_runetfreedom">runetfreedom/russia-v2ray-rules-dat</string>
+    <string name="preset_loyalsoldier">Loyalsoldier/v2ray-rules-dat</string>
+    <string name="applying_preset">در حال اعمال پیش‌فرض: %1$s</string>
+    <string name="downloading_file">در حال دانلود %1$s...</string>
+    <string name="resource_up_to_date">به‌روز</string>
+    <string name="all_resources_up_to_date">تمام منابع به‌روز هستند</string>
+
+    <!-- Logs Screen -->
+    <string name="toggle_pause">مکث/ادامه</string>
+    <string name="copy_logs">کپی گزارش‌ها</string>
+    <string name="clear_logs">پاک کردن گزارش‌ها</string>
+
+    <!-- Dialogs & Info -->
+    <string name="vpn_permission_denied">مجوز VPN رد شد</string>
+    <string name="replace_profile_q">آیا پروفایل \'%1$s\' جایگزین شود؟</string>
+    <string name="enable_easy_import">فعال‌سازی وارد کردن آسان</string>
+    <string name="easy_import_desc">برای باز شدن مستقیم لینک‌های \'dpn.local\' در برنامه، لطفاً \'لینک‌های پشتیبانی شده\' را در تنظیمات سیستم فعال کنید.</string>
+    <string name="deep_link_settings_not_available">تنظیمات دیپ لینک در دسترس نیست</string>
+    <string name="could_not_open_settings">تنظیمات باز نشد</string>
+    <string name="invalid_link">لینک نامعتبر</string>
+    <string name="profile_added">پروفایل \'%1$s\' اضافه شد</string>
+    <string name="failed_to_add_profile">افزودن پروفایل ناموفق بود: %1$s</string>
+    <string name="group_added">گروه \'%1$s\' اضافه شد</string>
+    <string name="failed_to_add_group">افزودن گروه ناموفق بود: %1$s</string>
+    
+    <!-- P2P -->
+    <string name="p2p_receive">دریافت (P2P)</string>
+    <string name="p2p_share">اشتراک‌گذاری (P2P)</string>
+    <string name="p2p_scan_qr_desc">کد QR را از دستگاه دیگری اسکن کنید.</string>
+    <string name="p2p_scan_title">اسکن QR</string>
+    <string name="p2p_manual_input">ورود دستی P2P</string>
+    <string name="p2p_url_label">آدرس URL گیرنده</string>
+    <string name="p2p_token_label">توکن گیرنده</string>
+    <string name="p2p_camera_permission_denied">مجوز دوربین لازم است</string>
+    <string name="grant_camera_permission">اعطای مجوز دوربین</string>
+    <string name="p2p_share_msg">دستگاه %1$s می‌خواهد \'%2$s\' را به اشتراک بگذارد.</string>
+    <string name="p2p_replace_msg">این مورد وجود دارد. جایگزین شود؟</string>
+    <string name="p2p_sent_success">با موفقیت ارسال شد</string>
+    <string name="p2p_send_failed">ارسال ناموفق بود: %1$s</string>
+    <string name="p2p_server_error">خطای سرور P2P: %1$s</string>
+    <string name="p2p_processed">مورد \'%1$s\' پردازش شد</string>
+    <string name="p2p_same_network_info">مطمئن شوید هر دو دستگاه به یک شبکه وای‌فای متصل هستند.</string>
+    <string name="p2p_url">آدرس URL: %1$s</string>
+    <string name="p2p_token">توکن: %1$s</string>
+
+    <!-- Notifications & Updates -->
+    <string name="notification_channel_name">وضعیت سرویس</string>
+    <string name="notification_content_active">VPN فعال است</string>
+    <string name="notification_action_stop">توقف</string>
+    <string name="app_updates_channel_name">به‌روزرسانی‌های برنامه</string>
+    <string name="update_available_title">به‌روزرسانی موجود است</string>
+    <string name="update_available_text">نسخه جدید %1$s موجود است.</string>
+    <string name="update_dialog_message">نسخه جدیدی (%1$s) موجود است. اکنون به‌روزرسانی شود؟</string>
+    <string name="update_now">به‌روزرسانی</string>
+    <string name="downloading_update">در حال دانلود به‌روزرسانی...</string>
+    <string name="update_failed_msg">دانلود به‌روزرسانی ناموفق بود.</string>
+    <string name="connected">متصل شد</string>
+    <string name="disconnected">قطع شد</string>
+    <string name="download">دانلود</string>
+    <string name="upload">آپلود</string>
+    <string name="ping_tools">ابزار پینگ</string>
+    <string name="ping_selected">پینگ انتخابی</string>
+    <string name="ping_all">پینگ همه</string>
+    <string name="ping_unknown">نامشخص</string>
+    <string name="ping_timeout">تایم‌اوت</string>
+    <string name="ping_excellent">عالی</string>
+    <string name="ping_good">خوب</string>
+    <string name="ping_medium">متوسط</string>
+    <string name="ping_bad">ضعیف</string>
+    <string name="external_link_warning_title">لینک خارجی</string>
+    <string name="external_link_warning_body">مسئولیت باز کردن این لینک با شماست.</string>
+    <string name="open_link">باز کردن لینک</string>
+    <string name="auto_connect">اتصال هوشمند</string>
+    <string name="auto_connect_desc">پینگ همه پروفایل‌ها و اتصال به سریع‌ترین مورد هنگام روشن کردن VPN.</string>
+    <string name="auto_connect_scanning">یافتن بهترین سرور...</string>
+    <string name="auto_connect_scanning_progress">در حال یافتن بهترین سرور... %1$d/%2$d</string>
+    <string name="auto_connect_background_progress">تعداد سرورها زیاد است. هنوز در حال اسکن... %1$d/%2$d</string>
+    <string name="cancel_auto_connect_scan">توقف اسکن</string>
+    <string name="testing_profile">تست: %1$s</string>
+    <string name="connection_mode">حالت اتصال</string>
+    <string name="manual_mode">دستی</string>
+    <string name="auto_mode">خودکار</string>
+    <string name="connection_automation">خودکارسازی اتصال</string>
+    <string name="vpn_sharing">اشتراک‌گذاری VPN</string>
+    <string name="share_vpn_hotspot">اشتراک‌گذاری از طریق هات‌اسپات</string>
+    <string name="share_vpn_hotspot_desc">راهنما و فعال‌سازی اشتراک‌گذاری VPN روی هات‌اسپات.</string>
+    <string name="share_vpn_usb">اشتراک‌گذاری از طریق پروکسی USB</string>
+    <string name="share_vpn_usb_desc">راهنما و فعال‌سازی حالت پروکسی USB برای کامپیوتر/لپ‌تاپ.</string>
+    <string name="app_routing">مسیریابی برنامه‌ها</string>
+    <string name="app_routing_desc">انتخاب برنامه‌هایی که از VPN استفاده می‌کنند.</string>
+    <string name="search_apps">جستجوی برنامه‌ها</string>
+    <string name="selected_apps_count">برنامه‌های انتخاب شده: %1$d</string>
+    <string name="loading_apps">در حال بارگذاری برنامه‌های نصب‌شده...</string>
+    <string name="hotspot_step_1">این قابلیت را فعال کنید، سپس تنظیمات هات‌اسپات گوشی را باز کنید.</string>
+    <string name="hotspot_step_2">هات‌اسپات را روشن کنید و دستگاه دیگر را به آن متصل کنید.</string>
+    <string name="hotspot_step_3">DPN را متصل نگه دارید و اینترنت دستگاه متصل را تست کنید.</string>
+    <string name="usb_step_1">اشکال‌زدایی USB (USB Debugging) را فعال کرده و گوشی را با کابل به کامپیوتر وصل کنید.</string>
+    <string name="usb_step_2">این قابلیت را فعال کنید و DPN را در گوشی متصل نگه دارید.</string>
+    <string name="usb_step_3">طبق راهنمای کلاینت پروکسی در کامپیوتر، ترافیک را از گوشی عبور دهید.</string>
+    <string name="permissions_intro_title">مجوزها و دلایل</string>
+    <string name="permissions_intro_body">DPN برای اتصال اصلی به VPN و نوتیفیکیشن نیاز دارد. اشتراک‌گذاری P2P دستی است و نیاز به دوربین دارد.</string>
+    <string name="permissions_required">ضروری: VPN، اعلان‌ها</string>
+    <string name="permissions_optional">اختیاری: دوربین (برای QR)</string>
+    <string name="open">باز کردن</string>
+    <string name="open_logs_desc">مشاهده و کپی لاگ‌های فعلی.</string>
+    <string name="open_hotspot_settings">باز کردن تنظیمات هات‌اسپات</string>
+    <string name="open_tethering_settings">باز کردن تنظیمات اشتراک‌گذاری اینترنت</string>
+    <string name="open_developer_options">باز کردن گزینه‌های توسعه‌دهنده</string>
+    <string name="location_not_detected_tap">لوکیشن هنوز شناسایی نشده. روی پرچم یا پینگ بزنید.</string>
+</resources>

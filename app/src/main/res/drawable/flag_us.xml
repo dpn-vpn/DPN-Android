@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="1235"
+    android:viewportHeight="650">
+    <path
+        android:fillColor="#B22234"
+        android:pathData="M0,0h1235v650H0z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,50h1235v50H0zM0,150h1235v50H0zM0,250h1235v50H0zM0,350h1235v50H0zM0,450h1235v50H0zM0,550h1235v50H0z"/>
+    <path
+        android:fillColor="#3C3B6E"
+        android:pathData="M0,0h494v350H0z"/>
+    <!-- Stars omitted for simplicity in manual vector creation, strictly minimal representation -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M247,175l10,30h30l-25,18l10,30l-25,-18l-25,18l10,-30l-25,-18h30z"/>
+</vector>
